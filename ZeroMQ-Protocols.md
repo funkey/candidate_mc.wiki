@@ -6,7 +6,8 @@ Initial optimization request (INITIAL_REQ):
 ```python
 '\x00' # first byte 0 == INITIAL_REQ
 {
-    "dims" : int # number of dimensions of optimization problem
+    "dims" : int            # number of dimensions of optimization problem
+    "initial_x" : [ float ] # starting point for optimization
     "parameters" : # optional
     {
         "lambda"       : float  # regularizer weight
