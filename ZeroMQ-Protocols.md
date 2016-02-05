@@ -33,7 +33,8 @@ Evaluate response (EVALUATE_RES):
 ```python
 '\x02' # first byte 2 == EVALUATE_RES
 {
-    "x" : [ float ] # next x to evaluate
+    "x"   : [ float ] # next x to evaluate
+    "eps" : float,    # current eps
 }
 ```
 
