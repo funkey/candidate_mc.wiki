@@ -2,7 +2,7 @@
 
 The bundle optimizer finds a minimum of
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=J%28x%29%20%3D%20%5Cfrac%7B1%7D%7B2%7D%5Clambda%7C%7Cx%7C%7C_2%5E2%20%2B%20P%28x%29%20%2B%20R%28x%29&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+![equation](http://www.sciweavers.org/tex2img.php?eq=J%28x%29%20%3D%20%5Cfrac%7B1%7D%7B2%7D%5Clambda%7C%7Cx%7C%7C_2%5E2%20%2B%20P%28x%29%20%2B%20R%28x%29&bc=White&fc=Black&im=jpg&fs=12&ff=modern&edit=0)
 
 where `P(x)` is a convex function and `P(x)` is a concave function in `x`.
 
