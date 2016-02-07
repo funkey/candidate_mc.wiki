@@ -3,7 +3,7 @@
 The bundle optimizer finds a minimum of
 
 ```
-J(w) = ½λ|w|² + P(w) + R(w)
+J(x) = ½λ|x|² + P(x) + R(x)
 ```
 
 where `P(x)` is a convex function and `P(x)` is a concave function in `x`.
