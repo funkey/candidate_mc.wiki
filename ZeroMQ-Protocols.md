@@ -39,7 +39,7 @@ Continuation optimization request (CONTINUATION_REQ):
 
 Evaluate response (EVALUATE_P_RES) for value and gradient of convex part of objective P(x):
 ```python
-'\x02' # first byte 2 == EVALUATE_RES
+'\x02' # first byte 2 == EVALUATE_P_RES
 {
     "x"   : [ float ] # next x to evaluate
     "eps" : float,    # current eps
@@ -49,7 +49,7 @@ Evaluate response (EVALUATE_P_RES) for value and gradient of convex part of obje
 
 Evaluate response (EVALUATE_R_RES) for value and gradient of concave part of objective R(x):
 ```python
-'\x02' # first byte 2 == EVALUATE_RES
+'\x02' # first byte 4 == EVALUATE_R_RES
 {
     "x"   : [ float ] # next x to evaluate
     "eps" : float,    # current eps
